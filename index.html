@@ -1,0 +1,238 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio | Anjali</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f8f7ff;
+            color: #29243d;
+        }
+
+        header {
+            background: #ffffff;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            box-shadow: 0 2px 10px #ddd;
+        }
+
+        header h2 {
+            color: #7952b3;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #29243d;
+            margin-left: 20px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #7952b3;
+        }
+
+        section {
+            padding: 65px 10%;
+        }
+
+        .home {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .home h1 {
+            font-size: 45px;
+            margin-bottom: 15px;
+        }
+
+        .home span {
+            color: #7952b3;
+        }
+
+        .home p {
+            font-size: 18px;
+            line-height: 1.8;
+            max-width: 650px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #7952b3;
+            color: white;
+            padding: 13px 25px;
+            margin-top: 25px;
+            border-radius: 25px;
+            text-decoration: none;
+        }
+
+        h2.title {
+            text-align: center;
+            color: #7952b3;
+            margin-bottom: 30px;
+            font-size: 30px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            margin: 15px auto;
+            max-width: 750px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px #e2ddef;
+            line-height: 1.8;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .skills span {
+            background: #e9ddff;
+            color: #68449d;
+            padding: 13px 22px;
+            border-radius: 25px;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #29243d;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media(max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav a {
+                margin: 7px;
+                font-size: 13px;
+            }
+
+            .home h1 {
+                font-size: 32px;
+            }
+
+            section {
+                padding: 45px 6%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h2>Anjali.</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+    <h1>Hello, I'm <span>Anjali!</span></h1>
+    <h3>Computer Science & Data Science Student</h3>
+    <p>
+        Welcome to my personal portfolio!
+        I am passionate about technology, programming,
+        creativity and learning new things.
+        I believe in learning, growing and creating.
+    </p>
+    <a href="#about" class="btn">Explore My Portfolio</a>
+</section>
+
+<section id="about">
+    <h2 class="title">About Me</h2>
+    <div class="card">
+        <p>
+            I am Anjali, a first-year B.Tech student
+            specializing in Computer Science and Data Science
+            at NRI University.
+
+            I am interested in programming, web development
+            and Artificial Intelligence.
+
+            My goal is to improve my technical knowledge,
+            participate in innovative projects and become
+            a successful professional.
+        </p>
+    </div>
+</section>
+
+<section id="skills">
+    <h2 class="title">My Skills</h2>
+    <div class="skills">
+        <span>Python</span>
+        <span>HTML</span>
+        <span>CSS</span>
+        <span>JavaScript</span>
+        <span>Communication</span>
+        <span>Teamwork</span>
+        <span>Problem Solving</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="title">My Projects</h2>
+
+    <div class="card">
+        <h3>1. Personal Portfolio Website</h3>
+        <p>A responsive website to introduce myself and showcase my skills.</p>
+    </div>
+
+    <div class="card">
+        <h3>2. Healthy Food and Nutrition</h3>
+        <p>A website that shares information about healthy food and nutrition.</p>
+    </div>
+
+    <div class="card">
+        <h3>3. University Scholarship Allocation</h3>
+        <p>A Python project that helps evaluate student scholarship eligibility.</p>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="title">Contact Me</h2>
+    <div class="card">
+        <p>Email: your-email@example.com</p>
+        <p>GitHub: github.com/your-username</p>
+        <p>Location: Andhra Pradesh, India</p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Anjali | Personal Portfolio</p>
+    <p>Designed with creativity and passion.</p>
+</footer>
+
+</body>
+</html>
